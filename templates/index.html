@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <title>ORBIT — Explore the Unknown</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="Orbit home">
+      <span class="logo-mark">✳</span> ORBIT
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#destinations">Destinations</a>
+      <a href="#mission">Our mission</a>
+    </nav>
+
+    <a class="header-link" href="#destinations">Start exploring <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="mission">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> YOUR NEXT ADVENTURE IS OUT THERE</p>
+        <h1>The universe<br>is <span>closer</span> than<br>you think.</h1>
+        <p class="hero-copy">
+          Discover distant worlds, drift through the cosmos, and see space
+          from a whole new perspective.
+        </p>
+        <a class="primary-button" href="#destinations">Explore destinations <span>↓</span></a>
+      </div>
+
+      <div class="orbit-label label-one">MARS <span>225M KM</span></div>
+      <div class="orbit-label label-two">LUNAR STATION <span>384K KM</span></div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="destinations" id="destinations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PICK YOUR HORIZON</p>
+          <h2>Worlds worth<br>the journey.</h2>
+        </div>
+        <p class="section-copy">
+          A small step away from everything familiar. Choose where your story begins.
+        </p>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card moon-card">
+          <div class="card-number">01 / THE MOON</div>
+          <div class="card-details">
+            <p>3 days away</p>
+            <h3>The Moon</h3>
+            <a href="#mission" aria-label="Explore the Moon">Explore <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="destination-card mars-card">
+          <div class="card-number">02 / THE RED PLANET</div>
+          <div class="card-details">
+            <p>7 months away</p>
+            <h3>Mars</h3>
+            <a href="#mission" aria-label="Explore Mars">Explore <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="destination-card europa-card">
+          <div class="card-number">03 / THE ICE MOON</div>
+          <div class="card-details">
+            <p>5 years away</p>
+            <h3>Europa</h3>
+            <a href="#mission" aria-label="Explore Europa">Explore <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#"><span class="logo-mark">✳</span> ORBIT</a>
+    <p>Made for the endlessly curious.</p>
+    <span>© 2026 ORBIT EXPLORATION</span>
+  </footer>
+</body>
+</html>
